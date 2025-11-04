@@ -1,0 +1,246 @@
+/* perfil.css - Estilos para la página de perfil */
+
+.profile-main {
+  min-height: calc(100vh - 200px);
+  padding: 40px 20px;
+  background: #b5f3f5;
+}
+
+.profile-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Header del Perfil */
+.profile-header {
+  background: linear-gradient(135deg, #38aab3 0%, #2d8a91 100%);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  color: white;
+}
+
+/* Estilos para las citas en el perfil */
+.info-value.citas-container {
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.cita-item {
+  margin-top: 8px;
+  padding: 12px;
+  background: #fff3e0;
+  border-left: 4px solid #e76f51;
+  border-radius: 6px;
+  transition: transform 0.2s ease;
+}
+
+.cita-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 2px 8px rgba(231, 111, 81, 0.2);
+}
+
+.cita-item:first-child {
+  margin-top: 0;
+}
+
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile-avatar i {
+  color: white;
+}
+
+.profile-header-info h1 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.profile-role {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.9;
+  padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* Secciones del Perfil */
+.profile-section {
+  padding: 40px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.profile-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: 24px;
+  color: #333;
+  margin: 0 0 30px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-title i {
+  font-size: 28px;
+  color: #38aab3;
+}
+
+/* Grid de Información */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-label {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-label i {
+  font-size: 18px;
+  color: #38aab3;
+}
+
+.info-value {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 3px solid #38aab3;
+}
+
+/* Acciones del Perfil */
+.profile-actions {
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  background: #f8f9fa;
+}
+
+.btn-action {
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-action i {
+  font-size: 20px;
+}
+
+.btn-edit {
+  background: #38aab3;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #2d8a91;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(56, 170, 179, 0.3);
+}
+
+.btn-password {
+  background: #07f399;
+  color: white;
+}
+
+.btn-password:hover {
+  background: #049960;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 167, 38, 0.3);
+}
+
+.btn-logout {
+  background: #d81612;
+  color: rgb(255, 255, 255);
+}
+
+.btn-logout:hover {
+  background: #e53935;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(239, 83, 80, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .profile-header-info h1 {
+    font-size: 24px;
+  }
+
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+    font-size: 60px;
+  }
+
+  .profile-section {
+    padding: 25px 20px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+    padding: 25px 20px;
+  }
+
+  .btn-action {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+

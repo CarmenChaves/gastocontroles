@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña - Mi Lugar Seguro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/recuperar.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="../index.html" class="logo-link">
+                <img src="../Assets/logo.PNG" alt="Logo" class="logo-img">
+            </a>
+        </div>
+    </nav>
+
+    <div class="recovery-container">
+        <h1 class="recovery-title">¿Olvidaste tu contraseña?</h1>
+        <p class="recovery-description">
+            Ingresa tu correo electrónico y te enviaremos un enlace para restablecerla.
+        </p>
+
+        <form id="recoveryForm">
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+            </div>
+            <button type="submit" class="btn-submit">Enviar enlace</button>
+        </form>
+
+        <div id="message" class="message"></div>
+        <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+
+    <script src="../JS/recuperar.js"></script>
+</body>
+</html>

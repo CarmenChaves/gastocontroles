@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Cita</title>
+</head>
+<body>
+    <h1>Prueba de Creación de Cita</h1>
+    <button onclick="probarCita()">Probar Crear Cita</button>
+    <pre id="resultado"></pre>
+
+    <script>
+        async function probarCita() {
+            const datos = {
+                identificacion: '123456789',
+                fecha: '2025-10-30',
+                hora: '14:00:00',
+                motivo: 'Prueba desde test.html'
+            };
+
+            try {
+                console.log('Enviando:', datos);
+                
+                const response = await fetch('/milugarseguro/api/citas.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(datos)
+                });
+
+                const result = await response.json();
+                console.log('Respuesta:', result);
+                
+                document.getElementById('resultado').textContent = 
+                    JSON.stringify(result, null, 2);
+
+            } catch (error) {
+                console.error('Error:', error);
+                document.getElementById('resultado').textContent = 
+                    'Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

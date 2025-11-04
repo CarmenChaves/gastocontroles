@@ -1,0 +1,80 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #ebf8ff, #dbeafe);
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.box {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-bottom: 1.5rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.btn.upload {
+  background-color: #2563eb;
+  color: white;
+}
+
+.btn.submit {
+  background-color: #16a34a;
+  color: white;
+}
+
+.btn.agregar {
+  background-color: #2563eb;
+  color: white;
+}
+
+.pacientes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pacientes-table th, .pacientes-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ccc;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Perfil - Mi Lugar Seguro</title>
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <link rel="stylesheet" href="../CSS/perfil.css" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+ <header class="header">
+  <div class="logo-container">
+    <a href="../index.html">
+      <img src="../Assets/logo.PNG" height="100" alt="Logo">
+    </a>
+  </div>
+  <nav class="navbar">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li> 
+      <li><a href="Agenda.html">Agenda</a></li>
+      <li><a href="Citas.html">Citas</a></li>
+      <li><a href="Linea.html">Línea de emergencia</a></li>
+   <li><a href="perfil.html" class="active">
+      <img src="../Assets/user.gif" alt="Mi Perfil" style="height: 70px; vertical-align: middle;">
+    </a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Contenido Principal del Perfil -->
+  <main class="profile-main">
+    <div class="profile-container">
+      <!-- Sección de Header del Perfil -->
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <i class='bx bxs-user-circle'></i>
+        </div>
+        <div class="profile-header-info">
+          <h1 id="profileName">Cargando...</h1>
+          <p class="profile-role" id="profileRole">---</p>
+        </div>
+      </div>
+
+      <!-- Sección de Información Personal -->
+      <div class="profile-section">
+        <h2 class="section-title">
+          <i class='bx bxs-info-circle'></i>
+          Información Personal
+        </h2>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-envelope'></i>
+              Correo Electrónico
+            </span>
+            <span class="info-value" id="profileEmail">---</span>
+          </div>
+          
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-id-card'></i>
+              Identificación
+            </span>
+            <span class="info-value" id="profileId">---</span>
+          </div>
+          
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-phone'></i>
+              Teléfono
+            </span>
+            <span class="info-value" id="profilePhone">---</span>
+          </div>
+          
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-calendar'></i>
+              Fecha de Nacimiento
+            </span>
+            <span class="info-value" id="profileBirthdate">---</span>
+          </div>
+        </div>
+        <!-- Dentro de <div class="info-grid"> -->
+        <div class="info-item">
+        <span class="info-label">
+            <i class='bx bxs-calendar-check'></i>
+            Citas pendientes
+        </span>
+        <span class="info-value" id="profileCitasPendientes">Cargando...</span>
+        </div>
+      </div>
+
+      <!-- Sección de Información Adicional (solo para estudiantes) -->
+      <div class="profile-section" id="studentSection" style="display: none;">
+        <h2 class="section-title">
+          <i class='bx bxs-graduation'></i>
+          Información Académica
+        </h2>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-book'></i>
+              Grado
+            </span>
+            <span class="info-value" id="profileGrade">---</span>
+          </div>
+          
+          <div class="info-item">
+            <span class="info-label">
+              <i class='bx bxs-group'></i>
+              Grupo
+            </span>
+            <span class="info-value" id="profileGroup">---</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sección de Acciones -->
+      <div class="profile-actions">
+        <button class="btn-action btn-edit" onclick="editProfile()">
+          <i class='bx bxs-edit'></i>
+          Editar Perfil
+        </button>
+        <button class="btn-action btn-password" onclick="changePassword()">
+          <i class='bx bxs-lock'></i>
+          Cambiar Contraseña
+        </button>
+        <button class="btn-action btn-logout" onclick="logout()">
+          <i class='bx bxs-log-out'></i>
+          Cerrar Sesión
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer style="text-align: center; padding: 30px; background-color: #38aab3; color: white; margin-top: 50px;">
+    <p>&copy; 2025 Mi Lugar Seguro. Todos los derechos reservados.</p>
+    <p>Sistema de Gestión Psicológica - Versión 1.0</p>
+  </footer>
+
+   <script src="../JS/auth.js"></script>
+  <script src="../JS/perfil.js"></script>
+</body>
+</html>

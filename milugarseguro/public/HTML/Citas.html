@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Agendar Cita</title>
+    <link rel="stylesheet" href="../CSS/citas.css">
+</head>
+<body>
+    <!-- Barra superior -->
+    <header>
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../Assets/logo.PNG" height="100" alt="Logo">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <h2>Agendar Nueva Cita</h2>
+        <form id="formCita">
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ana García">
+            </div>
+
+            <div class="form-group">
+                <label for="identificacion">Identificación</label>
+                <input type="number" id="identificacion" name="identificacion" required placeholder="Ej. 123456789">
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha de la cita</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hora">Hora de la cita</label>
+                <select id="hora" name="hora" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="08:00:00">08:00 AM</option>
+                    <option value="09:00:00">09:00 AM</option>
+                    <option value="10:00:00">10:00 AM</option>
+                    <option value="11:00:00">11:00 AM</option>
+                    <option value="14:00:00">02:00 PM</option>
+                    <option value="15:00:00">03:00 PM</option>
+                    <option value="16:00:00">04:00 PM</option>
+                    <option value="17:00:00">05:00 PM</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tipoConsulta">Tipo de consulta</label>
+                <select id="tipoConsulta" name="tipoConsulta" required>
+                    <option value="">-- Seleccione --</option>
+                    <option value="psicologica">Consulta psicológica</option>
+                    <option value="seguimiento">Seguimiento</option>
+                    <option value="evaluacion">Evaluación inicial</option>
+                    <option value="urgencia">Urgencia</option>
+                </select>
+            </div>
+
+            <button type="submit">Agendar Cita</button>
+        </form>
+    </main>
+
+    <script src="../JS/citas.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Lugar Seguro - Inicio</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+  
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="../public/Assets/logo.PNG" height="100" alt="Logo">
+    <nav>
+      <ul>
+        <li><a href="HTML/Inicio.html">Inicio</a></li> 
+        <li><a href="HTML/Agenda.html">Agenda</a></li>
+        <li><a href="HTML/Citas.html" >Citas</a></li>
+        <li><a href="HTML/Linea.html">Línea de emergencia</a></li>
+        <li><a href="HTML/Login.html">Iniciar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección Principal -->
+  <main id="inicio">
+    <div class="content-container">
+      <h1>Propósito</h1>
+      <p>
+         Se busca brindar un espacio de apoyo y bienestar emocional para las estudiantes, 
+          donde puedan sentirse escuchadas, comprendidas y acompañadas en su desarrollo 
+          personal y académico. A través de sesiones con la psicóloga, recursos de salud 
+          mental y un ambiente de confianza, se busca promover el autocuidado, el manejo 
+          del estrés y la construcción de herramientas para afrontar los desafíos de la vida estudiantil.
+      </p>
+      <button class="btn-iniciar" onclick="mostrarBienvenida()">Iniciar</button>
+    </div>
+    <div class="purpose-image">
+      <img src="../public/Assets/Psico.png" alt="Bienestar Mental" />
+    </div>
+  </main>
+
+  <!-- Menú desplegable de perfil (oculto por defecto) -->
+  <div class="profile-dropdown" id="profileDropdown" style="display: none; position: absolute; top: 20px; right: 20px; z-index: 1000;">
+    <div class="profile-icon" id="profileIcon">
+      <span id="profileInitial">👤</span>
+    </div>
+    <div class="dropdown-menu" id="dropdownMenu">
+      <div class="user-info">
+        <div id="userName">Cargando...</div>
+        <div id="userRoleDisplay" class="user-role">Rol: —</div>
+      </div>
+      <button id="logoutBtn" class="logout-btn">Cerrar sesión</button>
+    </div>
+  </div>
+
+
+     
+
+  <!-- Footer -->
+  <footer style="text-align: center; padding: 30px; background-color: #38aab3; color: white; margin-top: 50px;">
+    <p>&copy; 2025 Mi Lugar Seguro. Todos los derechos reservados.</p>
+    <p>Sistema de Gestión Psicológica - Versión 1.0</p>
+  </footer>
+
+    <script src="../public/JS/auth.js"></script>
+  <script src="../public/JS/JavaS.js"></script>
+
+</body>
+</html>

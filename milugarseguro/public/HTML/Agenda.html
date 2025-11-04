@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi lugar seguro - Agenda</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/Agenda.css">
+</head>
+<body>
+    <!-- Header -->
+   <header class="topbar">
+    <div class="logo-container">
+       <a href="../index.html">
+      <img src="../Assets/logo.PNG" alt="Logo" class="logo"></a>
+    </div>
+  </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Sección de Bienvenida -->
+        <section class="welcome-section">
+            <h1>Bienvenido</h1>
+            <div class="user-info">
+                <strong id="userNameDisplay">Cargando...</strong>
+                <p id="userRoleDisplay">Verificando sesión...</p>
+            </div>
+            <p>¡Hola! Este es tu espacio seguro para registrar tu estado emocional y gestionar tu bienestar. Selecciona cómo te sientes hoy:</p>
+            <div id="moodContainer"></div>
+        </section>
+
+        <!-- Sección de Métricas (Solo Psicólogas/Admin) -->
+        <section id="metricsSection" class="hidden">
+            <h2>Métricas</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Sesiones Completadas</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Pacientes Activos</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Tareas Pendientes</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">0</div>
+                    <div class="metric-label">Citas Próximas</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Calendario -->
+        <section id="calendarSection">
+            <h2>Calendario</h2>
+            <div class="calendar-header">
+                <button id="prevMonth">← </button>
+                <span class="calendar-month" id="currentMonth"></span>
+                <button id="nextMonth"> →</button>
+            </div>
+            <div class="weekdays">
+                <div class="weekday">Dom</div>
+                <div class="weekday">Lun</div>
+                <div class="weekday">Mar</div>
+                <div class="weekday">Mié</div>
+                <div class="weekday">Jue</div>
+                <div class="weekday">Vie</div>
+                <div class="weekday">Sáb</div>
+            </div>
+            <div id="calendarGrid"></div>
+        </section>
+
+        <!-- Sección de Cronograma (Solo Psicólogas/Admin) -->
+        <section id="scheduleSection" class="hidden">
+            <h2>Cronograma</h2>
+            <div class="schedule-form">
+                <input type="text" id="scheduleTitle" placeholder="Título de la tarea o cita">
+                <input type="datetime-local" id="scheduleDateTime">
+                <textarea id="scheduleDescription" placeholder="Descripción (opcional)"></textarea>
+                <button id="addScheduleBtn">Agregar a Cronograma</button>
+            </div>
+            <div id="scheduleList"></div>
+        </section>
+    </main>
+
+    <!-- Scripts: auth.js DEBE ir primero -->
+    <script src="../JS/auth.js"></script>
+    <script src="../JS/Agenda.js"></script>
+</body>
+</html>

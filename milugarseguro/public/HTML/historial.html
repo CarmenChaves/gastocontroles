@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial Clínico - Mi lugar seguro</title>
+    <link rel="stylesheet" href="../CSS/historial.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo-container">
+       <a href="../index.html">
+      <img src="../Assets/logo.PNG" alt="Logo" class="logo"></a>
+    </div>
+  </header>
+
+    <div class="container">
+        <div class="title-section">
+            <h2>Historial clínico</h2>
+            <p>Solicita tu información médica</p>
+        </div>
+
+        <form id="medicalHistoryForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Nombre completo"
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Correo electrónico"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="form-group">
+                <textarea
+                    id="requestReason"
+                    placeholder="¿A qué se debe tu solicitud?"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Solicitar</button>
+        </form>
+    </div>
+
+    <script src="../JS/historial.js"></script>
+</body>
+</html>

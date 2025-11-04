@@ -1,0 +1,302 @@
+/* ============================
+   Reset básico y box-sizing
+   ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================
+   Variables y base
+   ============================ */
+:root {
+  --bg-start: #c8f4f9;
+  --bg-end: #a8e6f0;
+  --card-bg: #ffffff;
+  --muted: #7f8c8d;
+  --title: #2c3e50;
+
+  --phone-bg: #81e6f3;
+  --phone-color: #04d0eb;
+
+  --email-bg: #8bc9fc;
+  --email-color: #429ce6;
+
+  --history-bg: #67c7b7;
+  --history-color:#10aa90 ;
+
+  --option-bg: #f8f9fa;
+  --option-hover-bg: #e9ecef;
+
+  --max-width: 500px;
+  --topbar-height: 80px;
+}
+
+/* ============================
+   Topbar (barra superior) + logo
+   ============================ */
+.topbar {
+  width: 100%;
+  height: 110px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+/* Contenedor del logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Logo con ancho fijo (110px) */
+.logo-container img {
+  width: 250px;   /* ancho fijo solicitado */
+  height: auto;
+  display: block;
+  /* border-radius: 6px; opcional */
+}
+
+
+/* Evita que la barra tape el contenido */
+html, body { height: 100%; }
+body {
+  padding-top: var(--topbar-height);
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: var(--title);
+}
+
+/* ============================
+   Tarjeta / contenedor
+   ============================ */
+.container {
+  background: var(--card-bg);
+  max-width: var(--max-width);
+  width: 100%;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  animation: slideUp 0.6s ease-out;
+}
+
+/* ============================
+   Header interno
+   ============================ */
+.header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.header h1 {
+  color: var(--title);
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ============================
+   Opciones de emergencia
+   ============================ */
+.emergency-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Opción individual */
+.option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: var(--option-bg);
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+  border: 2px solid transparent;
+}
+
+/* Hover de opción */
+.option:hover {
+  background: var(--option-hover-bg);
+  border-color: #dee2e6;
+  transform: translateY(-2px);
+}
+
+/* Icono circular */
+.option-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+/* Tamaño y alineación del icono (Boxicons) */
+.option-icon i {
+  font-size: 1.2rem;   /* ajusta el tamaño del icono aquí */
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Colores de fondo del círculo por tipo */
+.phone-icon { background: var(--phone-bg); }
+.email-icon { background: var(--email-bg); }
+.history-icon { background: var(--history-bg); }
+
+/* Color del icono (por defecto) */
+.phone-icon i { color: var(--phone-color); }
+.email-icon i { color: var(--email-color); }
+.history-icon i { color: var(--history-color); }
+
+/* Cambios al hacer hover sobre toda la opción:
+   - cambia color del icono
+   - cambia fondo del círculo (opcional, sutil)
+*/
+.option:hover .phone-icon i { color: #04d0eb; }
+.option:hover .email-icon i { color: #429ce6; }
+.option:hover .history-icon i { color: #10aa90; }
+
+.option:hover .phone-icon { background: #f0fbff; }
+.option:hover .email-icon { background: #eaf5ff; }
+.option:hover .history-icon { background: #ecfbf0; }
+
+/* Si quieres iconos más grandes en móviles */
+@media (max-width: 600px) {
+  .option-icon i { font-size: 1.4rem; }
+}
+
+/* Contenido textual de la opción */
+.option-content { flex: 1; }
+
+.option-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+.option-subtitle {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Botones de acción */
+.option-button {
+  background: white;
+  border: 2px solid #e5e7eb;
+  color: #374151;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  min-width: 90px;
+}
+
+/* Hover específicos para botones (lado derecho) */
+.option-button:hover { border-color: #9ca3af; background: #f9fafb; }
+.phone-button:hover { border-color: var(--phone-color); color: var(--phone-color); background: #5be6f8; }
+.email-button:hover { border-color: var(--email-color); color: var(--email-color); background: #6fb9f7; }
+.history-button:hover { border-color: var(--history-color); color: var(--history-color); background: #8cffec; }
+
+/* Efecto activo */
+.option-button:active { transform: scale(0.98); }
+
+/* ============================
+   Animaciones y alertas
+   ============================ */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Alerta personalizada (se añade dinámicamente desde JS) */
+.custom-alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #1eb392;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 1000;
+  transform: translateX(100%);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.custom-alert.show { transform: translateX(0); }
+
+.custom-alert .close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* ============================
+   Responsive
+   ============================ */
+@media (max-width: 600px) {
+  .container {
+    margin: 10px;
+    padding: 25px 20px;
+    max-width: 95%;
+  }
+
+  .header h1 { font-size: 1.6rem; }
+
+  .option {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    padding: 20px 15px;
+  }
+
+  .option-content { text-align: center; }
+
+  .option-button {
+    width: 100%;
+    max-width: 200px;
+    padding: 12px 20px;
+  }
+
+  .emergency-options { gap: 15px; }
+}
+
+.option-button {
+  font-size: 14px; /* Ajusta el tamaño del texto */
+  padding: 8px 12px; /* Reduce el espacio interno del botón */
+}
+
+
+

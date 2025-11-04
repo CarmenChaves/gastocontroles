@@ -1,0 +1,541 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #38aab3;
+}
+
+/* Header */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #ffffff;
+    height: 110px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+}
+
+/* Sección Misión/Visión */
+.section {
+    background-color: #b5f3f5;
+    padding: 80px 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.video-container {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInLeft 0.8s ease forwards;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* Proporción 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-wrapper:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+.text-container {
+    opacity: 0;
+    transform: translateX(50px);
+    animation: slideInRight 0.8s ease forwards 0.2s;
+}
+
+.text-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.text-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.text-content h2 {
+    font-size: 3em;
+    color: #38aab3;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.text-content h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #38aab3;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.text-content p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+}
+
+/* --- ESTILOS PARA LA SECCIÓN DE ACTIVIDADES --- */
+
+#actividades .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+/* Dos columnas: Video a la izquierda, Tarjeta a la derecha */
+.two-columns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 400px;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-wrapper:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Tarjeta de título y descripción (igual que MISIÓN) */
+.actividades-header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.actividades-header:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.actividades-header h2 {
+    font-size: 3em;
+    color: #38aab3;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.actividades-header h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #38aab3;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.actividades-header p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    text-align: justify;
+}
+
+/* Slider/Carousel debajo */
+.carousel-section {
+    width: 100%;
+    text-align: center;
+}
+
+.carousel-section h3 {
+    color: black;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 600;
+    position: relative;
+}
+
+.carousel-section h3::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #38aab3;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.carousel {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.carousel-item {
+    width: 100%;
+    max-width: 350px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.carousel-item h4 {
+    font-size: 1.2em;
+    color: #333;
+    margin: 0;
+    font-weight: 600;
+}
+
+.carousel-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Sección Nuestro Equipo */
+.team-section {
+    background-color: #b5f3f5;
+    padding: 80px 20px;
+    min-height: 100vh;
+}
+
+.team-header {
+    text-align: center;
+    margin-bottom: 60px;
+    opacity: 0;
+    animation: fadeInDown 0.8s ease forwards;
+}
+
+.team-header h2 {
+    font-size: 3em;
+    color: #38aab3;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.team-header h2::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #38aab3;
+    margin: 20px auto 0;
+    border-radius: 2px;
+}
+
+.team-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.team-card:nth-child(1) { animation-delay: 0.1s; }
+.team-card:nth-child(2) { animation-delay: 0.2s; }
+.team-card:nth-child(3) { animation-delay: 0.3s; }
+
+.team-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.team-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 25px;
+    border: 5px solid #38aab3;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.team-card:hover .team-photo {
+    transform: scale(1.1);
+    border-color: #2a8a52;
+}
+
+.team-name {
+    font-size: 1.5em;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.team-role {
+    font-size: 1em;
+    color: #38aab3;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Animaciones Keyframes */
+@keyframes slideInLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .section {
+        padding: 60px 15px;
+    }
+
+    .text-content {
+        padding: 35px 25px;
+    }
+
+    .text-content h2 {
+        font-size: 2.2em;
+    }
+
+    .text-content p {
+        font-size: 1em;
+    }
+
+    .video-container,
+    .text-container {
+        animation: fadeIn 0.8s ease forwards;
+        transform: none;
+    }
+
+    #actividades h2 {
+        font-size: 2.2em;
+    }
+
+    .video-wrapper.shorts {
+        padding-bottom: 150%;
+    }
+
+    .actividad-img,
+    .placeholder-img {
+        height: 200px;
+        max-width: 100%;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-header h2 {
+        font-size: 2.2em;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .text-content h2 {
+        font-size: 1.8em;
+    }
+
+    .text-content {
+        padding: 30px 20px;
+    }
+
+    #actividades h2 {
+        font-size: 1.8em;
+    }
+
+    .video-wrapper.shorts {
+        padding-bottom: 180%;
+    }
+
+    .actividad-img,
+    .placeholder-img {
+        height: 180px;
+        font-size: 1.1em;
+    }
+
+    .gallery h3 {
+        font-size: 1.5em;
+    }
+
+    .gallery h3 i {
+        font-size: 1.4em;
+    }
+
+    .team-header h2 {
+        font-size: 1.8em;
+    }
+}
+/* Ajuste de ancho para la tarjeta principal de Actividades */
+.actividades-header {
+    max-width: 650px; /* antes estaba en 500px */
+}
+
+/* Centrar y destacar la tarjeta de Cine Foro */
+.cine-foro {
+    width: 380px;
+    margin: 40px auto; /* centra el contenedor */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cine-foro iframe {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.cine-foro h4 {
+    margin-top: 10px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+

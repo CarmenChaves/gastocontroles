@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro - Mi Lugar Seguro</title>
+  <!-- RUTAS ACTUALIZADAS -->
+  <link rel="stylesheet" href="../CSS/registro.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra superior con logo -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="../index.html">
+        <img src="../Assets/logo.PNG" alt="Logo" class="logo">
+      </a>
+    </div>
+  </header>
+
+  <!-- Contenedor del formulario de registro -->
+  <main class="auth-container">
+    <form class="login-form" id="registerForm">
+      <h1 class="login-title">Crear cuenta</h1>
+
+      <div class="input-box">
+        <input type="text" placeholder="Nombre completo" required id="fullName" />
+        <i class='bx bxs-user'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="email" placeholder="Correo electrónico" required id="email" />
+        <i class='bx bxs-envelope'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="text" placeholder="Identificación" required id="identification" />
+        <i class='bx bxs-id-card'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Contraseña" required id="password" />
+        <i class="bx bx-show" id="togglePassword"></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Confirmar contraseña" required id="confirmPassword" />
+        <i class="bx bx-show" id="toggleConfirmPassword"></i>
+      </div>
+
+      <div class="input-box">
+        <select required id="userType">
+          <option value="">Tipo de persona</option>
+          <option value="estudiante">Estudiante</option>
+          <option value="docente">Docente</option>
+          <option value="psicologa">Psicóloga/o</option>
+          <option value="administrador">Administrador</option>
+        </select>
+        <i class='bx bxs-user-detail'></i>
+      </div>
+
+      <div class="remember-forgot-box" style="justify-content: center; margin-bottom: 25px;">
+        <div class="remember-me">
+          <input type="checkbox" id="terms" required />
+          <label for="terms">Acepto los <a href="#" style="color: #00796b; text-decoration: underline;">términos y condiciones</a></label>
+        </div>
+      </div>
+
+      <button class="login-button" type="submit" id="registerBtn">Registrarse</button>
+
+      <p class="dont-have-an-account">
+        ¿Ya tienes una cuenta?
+        <a href="Login.html">Iniciar sesión</a>
+      </p>
+    </form>
+  </main>
+
+  <!-- RUTA ACTUALIZADA -->
+  <script src="../JS/Registro.js"></script>
+</body>
+</html>

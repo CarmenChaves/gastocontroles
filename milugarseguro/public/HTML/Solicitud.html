@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Solicitud de Historial</title>
+  <!-- RUTA ACTUALIZADA -->
+  <link rel="stylesheet" href="../CSS/solicitud.css">
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <div class="header">
+        <h1>Sistema de Gestión - Psicología</h1>
+        <button onclick="subirArchivo()" class="btn upload">Subir</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2 class="section-title">Historia</h2>
+      <form action="SubirHistoria" method="post">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" name="nombreCompleto" placeholder="Ingrese nombre completo" required>
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" name="correoElectronico" placeholder="correo@ejemplo.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>¿A qué se debe su visita actual?</label>
+          <textarea name="motivoVisita" rows="4" placeholder="Describa el motivo de su visita..." required></textarea>
+        </div>
+        <button type="submit" class="btn submit">Subir Historia</button>
+      </form>
+    </div>
+
+    <div class="box">
+      <h2 class="section-title">Registro pacientes</h2>
+      <form action="AgregarPaciente" method="post" class="add-paciente-form">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="number" name="edad" placeholder="Edad" required>
+        <input type="text" name="motivo" placeholder="Motivo de consulta" required>
+        <input type="date" name="fecha" required>
+        <button type="submit" class="btn agregar">Agregar Paciente</button>
+      </form>
+
+      <table class="pacientes-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Motivo de consulta</th>
+            <th>Fecha</th>
+          </tr>
+        </thead>
+        <tbody id="tablaPacientes">
+          <!-- Se llena dinámicamente -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

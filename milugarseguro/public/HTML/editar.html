@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Perfil - Mi Lugar Seguro</title>
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/editar.css">
+
+</head>
+<body>
+       <!-- Header -->
+   <header class="topbar">
+    <div class="logo-container">
+       <a href="../index.html">
+      <img src="../Assets/logo.PNG" alt="Logo" class="logo"></a>
+    </div>
+  </header>
+
+  <div class="modal-container">
+    <div class="modal-header">
+      <i class='bx bxs-user-circle'></i>
+      <h2>Editar Perfil</h2>
+      <p>Actualiza tu información personal</p>
+    </div>
+
+    <div class="modal-body">
+      <div id="alertContainer"></div>
+
+      <form id="editProfileForm">
+        <div class="form-group">
+          <label class="form-label">
+            <i class='bx bxs-user'></i>
+            Nombre Completo
+          </label>
+          <input type="text" class="form-input" id="nombreCompleto" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">
+            <i class='bx bxs-envelope'></i>
+            Correo Electrónico
+          </label>
+          <input type="email" class="form-input" id="email" disabled>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">
+              <i class='bx bxs-id-card'></i>
+              Identificación
+            </label>
+            <input type="text" class="form-input" id="identificacion" disabled>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">
+              <i class='bx bxs-phone'></i>
+              Teléfono
+            </label>
+            <input type="tel" class="form-input" id="telefono">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">
+            <i class='bx bxs-calendar'></i>
+            Fecha de Nacimiento
+          </label>
+          <input type="date" class="form-input" id="fechaNacimiento">
+        </div>
+
+        <div id="studentFields" style="display: none;">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">
+                <i class='bx bxs-book'></i>
+                Grado
+              </label>
+              <input type="text" class="form-input" id="grado">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">
+                <i class='bx bxs-group'></i>
+                Grupo
+              </label>
+              <input type="text" class="form-input" id="grupo">
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="modal-footer">
+      <button type="button" class="btn btn-cancel" onclick="cancelar()">
+        <i class='bx bx-x'></i>
+        Cancelar
+      </button>
+      <button type="submit" form="editProfileForm" class="btn btn-save" id="btnGuardar">
+        <i class='bx bx-check'></i>
+        Guardar Cambios
+      </button>
+    </div>
+  </div>
+
+  <!-- JS externo -->
+  <script src="../JS/editar.js"></script>
+</body>
+</html>

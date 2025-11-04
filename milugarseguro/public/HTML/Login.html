@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Mi Lugar Seguro</title>
+  <!-- RUTAS ACTUALIZADAS -->
+  <link rel="stylesheet" href="../CSS/login.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Barra superior con logo -->
+  <header class="header">
+    <div class="logo-container">
+      <a href="../index.html">
+        <img src="../Assets/logo.PNG" alt="Logo" class="logo">
+      </a>
+    </div>
+  </header>
+
+  <!-- Contenedor del formulario de login -->
+  <main class="auth-container">
+    <form class="login-form" id="loginForm">
+      <h1 class="login-title">Iniciar sesión</h1>
+
+      <div class="input-box">
+        <input type="email" placeholder="Correo electrónico" required />
+        <i class='bx bxs-envelope'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="text" placeholder="Identificación" required />
+        <i class='bx bxs-id-card'></i>
+      </div>
+
+      <div class="input-box">
+        <input type="password" placeholder="Contraseña" required id="password" />
+        <i class="bx bx-show" id="togglePassword"></i>
+      </div>
+
+      <div class="input-box">
+        <select required>
+          <option value="">Tipo de persona</option>
+          <option value="estudiante">Estudiante</option>
+          <option value="docente">Docente</option>
+          <option value="psicologa">Psicóloga</option>
+          <option value="administrador">Administrador</option>
+        </select>
+        <i class='bx bxs-user-detail'></i>
+      </div>
+
+      <div class="remember-forgot-box">
+        <div class="remember-me">
+          <input type="checkbox" id="recordar" />
+          <label for="recordar">Recordar</label>
+        </div>
+        <a class="forgot-password" href="../HTML/restablecer.html">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <button class="login-button" type="submit">Acceder</button>
+
+      <p class="dont-have-an-account">
+        ¿No tienes una cuenta?
+        <a href="Registro.html">Registrar</a>
+      </p>
+    </form>
+  </main>
+
+  <!-- RUTA ACTUALIZADA -->
+  <script src="../JS/Login.js"></script>
+</body>
+</html>
